@@ -1,1 +1,1 @@
-![OOIPY Logo](https://github.com/ooipy/ooipy/tree/master/docs/source/imgs/OOIPY_Logo.png)
+[[https://github.com/ooipy/ooipy/blob/master/docs/source/imgs/OOIPY_Logo.png|alt=ooipy_logo]]
