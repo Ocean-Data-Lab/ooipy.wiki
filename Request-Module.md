@@ -1,5 +1,3 @@
-# Request Module
-
 The Request Module contains the tools to acquire data from the OOI Raw Data Server.
 
 ## hydrophone
