@@ -1,1 +1,0 @@
-Documentation can be found here: [OOIPY Documentation](https://ooipy.readthedocs.io/en/latest/)
